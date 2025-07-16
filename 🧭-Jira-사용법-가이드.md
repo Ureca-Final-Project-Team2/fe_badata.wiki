@@ -29,10 +29,10 @@ GitHub에서 이슈를 생성하면 Jira에 해당 작업이 자동으로 기록
 ## 📌 에픽 - 테스크 구조
 
 <!-- 에픽 구조도 1 -->
-<img src="https://github.com/user-attachments/assets/8c9e78c1-6079-4748-aece-7d1df8090e39" alt="에픽 구조도 1" width="600" />
+<img src="https://github.com/user-attachments/assets/8c9e78c1-6079-4748-aece-7d1df8090e39" alt="에픽 구조도 1" width="400" />
 
 <!-- 에픽 구조도 2 -->
-<img src="https://github.com/user-attachments/assets/5b46ef1b-1cc5-49db-997a-07e8b9d0fcd9" alt="에픽 구조도 2" width="600" />
+<img src="https://github.com/user-attachments/assets/5b46ef1b-1cc5-49db-997a-07e8b9d0fcd9" alt="에픽 구조도 2" width="400" height="235" />
 
 
 🔗 자세한 설명
@@ -46,19 +46,19 @@ GitHub에서 이슈를 생성하면 Jira에 해당 작업이 자동으로 기록
 
 | 설명 | 에픽 생성 화면 |
 |------|--------|
-| - Jira 목록 하단의 `+ 만들기` 버튼 클릭<br>- 업무 유형을 `Epic`으로 설정<br>- 예: `FE-마이페이지`, `BE-결제 모듈` | <img src="https://github.com/user-attachments/assets/1789da1c-5b80-4e8a-af51-93a607bd7c68" width="300" /> |
+| - Jira 목록 하단의 `+ 만들기` 버튼 클릭<br>- 업무 유형을 `Epic`으로 설정<br>- 예: `FE-마이페이지`, `BE-결제 모듈` | <img src="https://github.com/user-attachments/assets/1789da1c-5b80-4e8a-af51-93a607bd7c68" width="300" height="500" /> |
 
 ### 2. 팀장 - Task 생성
 
 | 설명 | 테스크 생성 화면 |
 |------|--------|
-| - 같은 방식으로 `Task` 유형 이슈 생성<br>- Epic에 속할 작업 단위 Task 등록<br>- 예: `UI 구성`, `DB 설계` | <img src="https://github.com/user-attachments/assets/8850ee16-3dde-4da5-b6b9-56565f229388" width="300" /> |
+| - 같은 방식으로 `Task` 유형 이슈 생성<br>- Epic에 속할 작업 단위 Task 등록<br>- 예: `UI 구성`, `DB 설계` | <img src="https://github.com/user-attachments/assets/8850ee16-3dde-4da5-b6b9-56565f229388" width="300" height="500" /> |
 
 ### 3. 팀장 - Task 상세 설정
 
 | 설명 | 테스크 상세 설정 화면 |
 |------|--------|
-| - Task 클릭 후 상세 설정<br>- **담당자, 레이블, 상위 항목, 기한** 지정<br>- 상위 항목을 Epic으로 지정 | <img src="https://github.com/user-attachments/assets/43ba8e40-dece-4492-99ad-e8c040b9601e" width="400" /> |
+| - Task 클릭 후 상세 설정<br>- **담당자, 레이블, 상위 항목, 기한** 지정<br>- 상위 항목을 Epic으로 지정 | <img src="https://github.com/user-attachments/assets/43ba8e40-dece-4492-99ad-e8c040b9601e" width="700" height="500" /> |
 
 > 🎯 Epic과 Task는 반드시 연결되어야 하며,  
 > Task 생성 시 "상위 항목"으로 Epic을 지정해 연결합니다.
